@@ -1,0 +1,40 @@
+# Jamie's Ultimate Security Studio - Unified Requirements
+# Core dependencies for complete integration
+
+# Web Framework & API
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.4.0
+
+# HTTP Client & Network
+httpx>=0.25.0
+requests>=2.31.0
+
+# CORS and Security
+python-multipart>=0.0.6
+
+# Database
+sqlite3
+
+# Async Support  
+aiofiles>=23.2.0
+
+# Utilities
+python-dotenv>=1.0.0
+
+# Optional but recommended for enhanced scanning
+# Install these if you want better tool integration:
+# python-nmap>=0.7.1
+# subprocess-run-async>=1.0.0
+
+# For AI integration (if connecting to external AI services)
+# openai>=1.0.0
+# anthropic>=0.3.0
+
+# For enhanced security scanning
+# beautifulsoup4>=4.12.0
+# lxml>=4.9.0
+
+# Development/Testing (optional)
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0

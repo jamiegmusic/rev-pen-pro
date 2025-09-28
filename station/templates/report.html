@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Report • Pro Pentest Station</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">📄 Report • {{ data.target }}</div>
+    <nav>
+      <a href="/">⬅ Back</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="card">
+      <div class="stats">
+        <div class="stat"><div class="num">{{ data.total_vulnerabilities }}</div><div class="label">Signals</div></div>
+        <div class="stat"><div class="num">{{ actionable_count }}</div><div class="label">Actionable</div></div>
+        <div class="stat"><div class="num">{{ data.primary_scans }}</div><div class="label">Primary Scans</div></div>
+        <div class="stat"><div class="num">{{ data.backup_scans }}</div><div class="label">Backup Scans</div></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Findings by Tool</h2>
+      {% for tool, items in by_tool.items() %}
+        <details open>
+          <summary><strong>{{ tool }}</strong> — {{ items|length }} items</summary>
+          <ul class="list">
+          {% for v in items %}
+            <li class="sev-{{ v.severity|lower }}">
+              <div class="heading">[{{ v.severity }}] {{ v.type }}</div>
+              <div class="desc">{{ v.description }}</div>
+              {% if v.recommendation %}
+                <div class="rec">💡 {{ v.recommendation }}</div>
+              {% endif %}
+            </li>
+          {% endfor %}
+          </ul>
+        </details>
+      {% endfor %}
+    </section>
+
+    {% if data.ai_analysis %}
+    <section class="card">
+      <h2>AI Analysis</h2>
+      <pre class="pre">{{ data.ai_analysis | tojson(indent=2) }}</pre>
+    </section>
+    {% endif %}
+  </main>
+</body>
+</html>

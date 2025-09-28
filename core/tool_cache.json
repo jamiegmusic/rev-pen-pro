@@ -1,0 +1,3045 @@
+{
+  "timestamp": "2025-09-18T02:35:54.687249",
+  "tools": {
+    "nmap": {
+      "name": "nmap",
+      "category": "reconnaissance",
+      "description": "Network discovery and security auditing utility",
+      "executable_path": "C:\\Program Files (x86)\\Nmap\\nmap.EXE",
+      "version": "Nmap version 7.80 ( https://nmap.org )",
+      "is_available": true,
+      "install_method": "apt install nmap | choco install nmap",
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [
+        "nmap -sC -sV target",
+        "nmap -p- target",
+        "nmap --script vuln target"
+      ],
+      "confidence_level": 0.9
+    },
+    "masscan": {
+      "name": "masscan",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - masscan",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "naabu": {
+      "name": "naabu",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - naabu",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "rustscan": {
+      "name": "rustscan",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - rustscan",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "zmap": {
+      "name": "zmap",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - zmap",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "amass": {
+      "name": "amass",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - amass",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "subfinder": {
+      "name": "subfinder",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - subfinder",
+      "executable_path": "C:\\Users\\jamie\\go\\bin\\subfinder.EXE",
+      "version": null,
+      "is_available": true,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.9
+    },
+    "assetfinder": {
+      "name": "assetfinder",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - assetfinder",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "findomain": {
+      "name": "findomain",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - findomain",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "github-subdomains": {
+      "name": "github-subdomains",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - github-subdomains",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "dnsrecon": {
+      "name": "dnsrecon",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - dnsrecon",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "fierce": {
+      "name": "fierce",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - fierce",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "dnsgen": {
+      "name": "dnsgen",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - dnsgen",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "altdns": {
+      "name": "altdns",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - altdns",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "dnsvalidator": {
+      "name": "dnsvalidator",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - dnsvalidator",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "whois": {
+      "name": "whois",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - whois",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "dig": {
+      "name": "dig",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - dig",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "nslookup": {
+      "name": "nslookup",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - nslookup",
+      "executable_path": "C:\\\\Windows\\\\System32\\nslookup.EXE",
+      "version": "Server:  UnKnown",
+      "is_available": true,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.9
+    },
+    "host": {
+      "name": "host",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - host",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "theHarvester": {
+      "name": "theHarvester",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - theHarvester",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "recon-ng": {
+      "name": "recon-ng",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - recon-ng",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "maltego": {
+      "name": "maltego",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - maltego",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "spiderfoot": {
+      "name": "spiderfoot",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - spiderfoot",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "shodan": {
+      "name": "shodan",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - shodan",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "censys": {
+      "name": "censys",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - censys",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "waybackurls": {
+      "name": "waybackurls",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - waybackurls",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "gau": {
+      "name": "gau",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - gau",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "hakrawler": {
+      "name": "hakrawler",
+      "category": "reconnaissance",
+      "description": "Information gathering and reconnaissance tools - hakrawler",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "gobuster": {
+      "name": "gobuster",
+      "category": "enumeration",
+      "description": "Directory/file, DNS and VHost busting tool",
+      "executable_path": "C:\\Users\\jamie\\go\\bin\\gobuster.EXE",
+      "version": "gobuster version 3.8.2",
+      "is_available": true,
+      "install_method": "go install github.com/OJ/gobuster/v3@latest",
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [
+        "gobuster dir -u http://target.com -w /path/to/wordlist",
+        "gobuster dns -d target.com -w /path/to/subdomains.txt"
+      ],
+      "confidence_level": 0.9
+    },
+    "dirbuster": {
+      "name": "dirbuster",
+      "category": "enumeration",
+      "description": "Service and application enumeration - dirbuster",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "dirb": {
+      "name": "dirb",
+      "category": "enumeration",
+      "description": "Service and application enumeration - dirb",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "feroxbuster": {
+      "name": "feroxbuster",
+      "category": "enumeration",
+      "description": "Service and application enumeration - feroxbuster",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "ffuf": {
+      "name": "ffuf",
+      "category": "enumeration",
+      "description": "Service and application enumeration - ffuf",
+      "executable_path": "C:\\Users\\jamie\\go\\bin\\ffuf.EXE",
+      "version": "ffuf version: 1.5.0-dev",
+      "is_available": true,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.9
+    },
+    "wfuzz": {
+      "name": "wfuzz",
+      "category": "enumeration",
+      "description": "Service and application enumeration - wfuzz",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "dirsearch": {
+      "name": "dirsearch",
+      "category": "enumeration",
+      "description": "Service and application enumeration - dirsearch",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "nikto": {
+      "name": "nikto",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - nikto",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "davtest": {
+      "name": "davtest",
+      "category": "enumeration",
+      "description": "Service and application enumeration - davtest",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "wig": {
+      "name": "wig",
+      "category": "enumeration",
+      "description": "Service and application enumeration - wig",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "whatweb": {
+      "name": "whatweb",
+      "category": "enumeration",
+      "description": "Service and application enumeration - whatweb",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "wappalyzer": {
+      "name": "wappalyzer",
+      "category": "enumeration",
+      "description": "Service and application enumeration - wappalyzer",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "builtwith": {
+      "name": "builtwith",
+      "category": "enumeration",
+      "description": "Service and application enumeration - builtwith",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "retire.js": {
+      "name": "retire.js",
+      "category": "enumeration",
+      "description": "Service and application enumeration - retire.js",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "enum4linux": {
+      "name": "enum4linux",
+      "category": "enumeration",
+      "description": "Service and application enumeration - enum4linux",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "smbclient": {
+      "name": "smbclient",
+      "category": "enumeration",
+      "description": "Service and application enumeration - smbclient",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "smbmap": {
+      "name": "smbmap",
+      "category": "enumeration",
+      "description": "Service and application enumeration - smbmap",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "rpcclient": {
+      "name": "rpcclient",
+      "category": "enumeration",
+      "description": "Service and application enumeration - rpcclient",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "ldapsearch": {
+      "name": "ldapsearch",
+      "category": "enumeration",
+      "description": "Service and application enumeration - ldapsearch",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "snmpwalk": {
+      "name": "snmpwalk",
+      "category": "enumeration",
+      "description": "Service and application enumeration - snmpwalk",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "onesixtyone": {
+      "name": "onesixtyone",
+      "category": "enumeration",
+      "description": "Service and application enumeration - onesixtyone",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "nbtscan": {
+      "name": "nbtscan",
+      "category": "enumeration",
+      "description": "Service and application enumeration - nbtscan",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "nuclei": {
+      "name": "nuclei",
+      "category": "vulnerability_scanning",
+      "description": "Fast and customizable vulnerability scanner",
+      "executable_path": "C:\\Users\\jamie\\go\\bin\\nuclei.EXE",
+      "version": null,
+      "is_available": true,
+      "install_method": "go install -v github.com/projectdiscovery/nuclei/v2/cmd/nuclei@latest",
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [
+        "nuclei -u https://target.com",
+        "nuclei -l targets.txt -t cves/",
+        "nuclei -u target -severity critical,high"
+      ],
+      "confidence_level": 0.9
+    },
+    "openvas": {
+      "name": "openvas",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - openvas",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "nessus": {
+      "name": "nessus",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - nessus",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "nexpose": {
+      "name": "nexpose",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - nexpose",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "qualys": {
+      "name": "qualys",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - qualys",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "skipfish": {
+      "name": "skipfish",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - skipfish",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "w3af": {
+      "name": "w3af",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - w3af",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "arachni": {
+      "name": "arachni",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - arachni",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "zap": {
+      "name": "zap",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - zap",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "burpsuite": {
+      "name": "burpsuite",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - burpsuite",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "sqlmap": {
+      "name": "sqlmap",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - sqlmap",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "nosqlmap": {
+      "name": "nosqlmap",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - nosqlmap",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "commix": {
+      "name": "commix",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - commix",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "xsshunter": {
+      "name": "xsshunter",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - xsshunter",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "dalfox": {
+      "name": "dalfox",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - dalfox",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "xsstrike": {
+      "name": "xsstrike",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - xsstrike",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "paramspider": {
+      "name": "paramspider",
+      "category": "vulnerability_scanning",
+      "description": "Vulnerability detection and scanning - paramspider",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "metasploit": {
+      "name": "metasploit",
+      "category": "exploitation",
+      "description": "Penetration testing framework",
+      "executable_path": "C:\\Users\\jamie\\ProPentestKit\\exploits\\metasploit",
+      "version": null,
+      "is_available": true,
+      "install_method": "curl https://raw.githubusercontent.com/rapid7/metasploit-omnibus/master/config/templates/metasploit-framework-wrappers/msfupdate.erb > msfinstall && chmod 755 msfinstall && ./msfinstall",
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [
+        "msfconsole",
+        "msfvenom -p windows/meterpreter/reverse_tcp LHOST=IP LPORT=4444 -f exe > payload.exe"
+      ],
+      "confidence_level": 0.9
+    },
+    "empire": {
+      "name": "empire",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - empire",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "cobalt-strike": {
+      "name": "cobalt-strike",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - cobalt-strike",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "armitage": {
+      "name": "armitage",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - armitage",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "beef": {
+      "name": "beef",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - beef",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "social-engineer-toolkit": {
+      "name": "social-engineer-toolkit",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - social-engineer-toolkit",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "veil": {
+      "name": "veil",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - veil",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "thefatrat": {
+      "name": "thefatrat",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - thefatrat",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "msfvenom": {
+      "name": "msfvenom",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - msfvenom",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "shellter": {
+      "name": "shellter",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - shellter",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "evasion": {
+      "name": "evasion",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - evasion",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "covenant": {
+      "name": "covenant",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - covenant",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "powersploit": {
+      "name": "powersploit",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - powersploit",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "nishang": {
+      "name": "nishang",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - nishang",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "invoke-obfuscation": {
+      "name": "invoke-obfuscation",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - invoke-obfuscation",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "unicorn": {
+      "name": "unicorn",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - unicorn",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "fatrat": {
+      "name": "fatrat",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - fatrat",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "phantom-evasion": {
+      "name": "phantom-evasion",
+      "category": "exploitation",
+      "description": "Exploitation frameworks and tools - phantom-evasion",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "bloodhound": {
+      "name": "bloodhound",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - bloodhound",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "sharphound": {
+      "name": "sharphound",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - sharphound",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "powerup": {
+      "name": "powerup",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - powerup",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "winpeas": {
+      "name": "winpeas",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - winpeas",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "linpeas": {
+      "name": "linpeas",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - linpeas",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "privilege-escalation-awesome-scripts-suite": {
+      "name": "privilege-escalation-awesome-scripts-suite",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - privilege-escalation-awesome-scripts-suite",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "gtfobins": {
+      "name": "gtfobins",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - gtfobins",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "lolbas": {
+      "name": "lolbas",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - lolbas",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "mimikatz": {
+      "name": "mimikatz",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - mimikatz",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "lazagne": {
+      "name": "lazagne",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - lazagne",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "secretsdump": {
+      "name": "secretsdump",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - secretsdump",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "hashcat": {
+      "name": "hashcat",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - hashcat",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "john": {
+      "name": "john",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - john",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "hydra": {
+      "name": "hydra",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - hydra",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "medusa": {
+      "name": "medusa",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - medusa",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "ncrack": {
+      "name": "ncrack",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - ncrack",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "patator": {
+      "name": "patator",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - patator",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "crowbar": {
+      "name": "crowbar",
+      "category": "post_exploitation",
+      "description": "Post-exploitation and persistence tools - crowbar",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "aircrack-ng": {
+      "name": "aircrack-ng",
+      "category": "wireless",
+      "description": "Wireless security testing tools - aircrack-ng",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "wifite": {
+      "name": "wifite",
+      "category": "wireless",
+      "description": "Wireless security testing tools - wifite",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "wifiphisher": {
+      "name": "wifiphisher",
+      "category": "wireless",
+      "description": "Wireless security testing tools - wifiphisher",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "eaphammer": {
+      "name": "eaphammer",
+      "category": "wireless",
+      "description": "Wireless security testing tools - eaphammer",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "hostapd-wpe": {
+      "name": "hostapd-wpe",
+      "category": "wireless",
+      "description": "Wireless security testing tools - hostapd-wpe",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "bettercap": {
+      "name": "bettercap",
+      "category": "wireless",
+      "description": "Wireless security testing tools - bettercap",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "kismet": {
+      "name": "kismet",
+      "category": "wireless",
+      "description": "Wireless security testing tools - kismet",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "reaver": {
+      "name": "reaver",
+      "category": "wireless",
+      "description": "Wireless security testing tools - reaver",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "pixiewps": {
+      "name": "pixiewps",
+      "category": "wireless",
+      "description": "Wireless security testing tools - pixiewps",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "wpspin": {
+      "name": "wpspin",
+      "category": "wireless",
+      "description": "Wireless security testing tools - wpspin",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "wash": {
+      "name": "wash",
+      "category": "wireless",
+      "description": "Wireless security testing tools - wash",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "airodump-ng": {
+      "name": "airodump-ng",
+      "category": "wireless",
+      "description": "Wireless security testing tools - airodump-ng",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "aireplay-ng": {
+      "name": "aireplay-ng",
+      "category": "wireless",
+      "description": "Wireless security testing tools - aireplay-ng",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "airmon-ng": {
+      "name": "airmon-ng",
+      "category": "wireless",
+      "description": "Wireless security testing tools - airmon-ng",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "mdk3": {
+      "name": "mdk3",
+      "category": "wireless",
+      "description": "Wireless security testing tools - mdk3",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "mdk4": {
+      "name": "mdk4",
+      "category": "wireless",
+      "description": "Wireless security testing tools - mdk4",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "volatility": {
+      "name": "volatility",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - volatility",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "rekall": {
+      "name": "rekall",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - rekall",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "autopsy": {
+      "name": "autopsy",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - autopsy",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "sleuthkit": {
+      "name": "sleuthkit",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - sleuthkit",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "foremost": {
+      "name": "foremost",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - foremost",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "binwalk": {
+      "name": "binwalk",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - binwalk",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "strings": {
+      "name": "strings",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - strings",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "hexdump": {
+      "name": "hexdump",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - hexdump",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "xxd": {
+      "name": "xxd",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - xxd",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "file": {
+      "name": "file",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - file",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "exiftool": {
+      "name": "exiftool",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - exiftool",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "steghide": {
+      "name": "steghide",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - steghide",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "stegsolve": {
+      "name": "stegsolve",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - stegsolve",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "zsteg": {
+      "name": "zsteg",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - zsteg",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "outguess": {
+      "name": "outguess",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - outguess",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "stepic": {
+      "name": "stepic",
+      "category": "forensics",
+      "description": "Digital forensics and analysis - stepic",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "set": {
+      "name": "set",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - set",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "gophish": {
+      "name": "gophish",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - gophish",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "king-phisher": {
+      "name": "king-phisher",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - king-phisher",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "phishing-frenzy": {
+      "name": "phishing-frenzy",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - phishing-frenzy",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "lucy": {
+      "name": "lucy",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - lucy",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "creepy": {
+      "name": "creepy",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - creepy",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "sherlock": {
+      "name": "sherlock",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - sherlock",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "osintgram": {
+      "name": "osintgram",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - osintgram",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "instaloader": {
+      "name": "instaloader",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - instaloader",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "twint": {
+      "name": "twint",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - twint",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "phoneinfoga": {
+      "name": "phoneinfoga",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - phoneinfoga",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "holehe": {
+      "name": "holehe",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - holehe",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "whatsmyname": {
+      "name": "whatsmyname",
+      "category": "social_engineering",
+      "description": "Social engineering and phishing tools - whatsmyname",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "ghidra": {
+      "name": "ghidra",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - ghidra",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "ida": {
+      "name": "ida",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - ida",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "radare2": {
+      "name": "radare2",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - radare2",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "x64dbg": {
+      "name": "x64dbg",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - x64dbg",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "ollydbg": {
+      "name": "ollydbg",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - ollydbg",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "windbg": {
+      "name": "windbg",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - windbg",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "gdb": {
+      "name": "gdb",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - gdb",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "objdump": {
+      "name": "objdump",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - objdump",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "readelf": {
+      "name": "readelf",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - readelf",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "nm": {
+      "name": "nm",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - nm",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "strace": {
+      "name": "strace",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - strace",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "ltrace": {
+      "name": "ltrace",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - ltrace",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "wireshark": {
+      "name": "wireshark",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - wireshark",
+      "executable_path": "C:\\Program Files\\wireshark",
+      "version": null,
+      "is_available": true,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.9
+    },
+    "tshark": {
+      "name": "tshark",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - tshark",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "tcpdump": {
+      "name": "tcpdump",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - tcpdump",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "netcat": {
+      "name": "netcat",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - netcat",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "socat": {
+      "name": "socat",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - socat",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "ncat": {
+      "name": "ncat",
+      "category": "reverse_engineering",
+      "description": "Reverse engineering and binary analysis - ncat",
+      "executable_path": "C:\\Program Files (x86)\\Nmap\\ncat.EXE",
+      "version": null,
+      "is_available": true,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.9
+    },
+    "cherrytree": {
+      "name": "cherrytree",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - cherrytree",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "keepnote": {
+      "name": "keepnote",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - keepnote",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "dradis": {
+      "name": "dradis",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - dradis",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "serpico": {
+      "name": "serpico",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - serpico",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "pwndoc": {
+      "name": "pwndoc",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - pwndoc",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "sysreptor": {
+      "name": "sysreptor",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - sysreptor",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "defectdojo": {
+      "name": "defectdojo",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - defectdojo",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "faraday": {
+      "name": "faraday",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - faraday",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "ghostwriter": {
+      "name": "ghostwriter",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - ghostwriter",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "ptportal": {
+      "name": "ptportal",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - ptportal",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "reconng": {
+      "name": "reconng",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - reconng",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    },
+    "magictree": {
+      "name": "magictree",
+      "category": "reporting",
+      "description": "Reporting and documentation tools - magictree",
+      "executable_path": null,
+      "version": null,
+      "is_available": false,
+      "install_method": null,
+      "dependencies": [],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "usage_examples": [],
+      "confidence_level": 0.0
+    }
+  }
+}

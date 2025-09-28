@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ProPentest AI Station</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Consolas', monospace;
+            background: #0d1117;
+            color: #c9d1d9;
+            overflow: hidden;
+        }
+        .station-container {
+            display: grid;
+            grid-template-columns: 300px 1fr 350px;
+            height: 100vh;
+        }
+
+        /* AI Side Panel */
+        .ai-panel {
+            background: #161b22;
+            border-right: 1px solid #30363d;
+            padding: 20px;
+            overflow-y: auto;
+        }
+        .ai-header {
+            color: #58a6ff;
+            font-size: 18px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .ai-status {
+            width: 8px;
+            height: 8px;
+            background: #3fb950;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        .ai-chat {
+            background: #0d1117;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            height: 300px;
+            padding: 15px;
+            overflow-y: auto;
+            margin-bottom: 15px;
+        }
+        .ai-input {
+            width: 100%;
+            background: #21262d;
+            border: 1px solid #30363d;
+            color: #c9d1d9;
+            padding: 10px;
+            border-radius: 6px;
+            resize: none;
+        }
+        .ai-suggestions {
+            margin-top: 15px;
+        }
+        .suggestion-btn {
+            display: block;
+            width: 100%;
+            background: #21262d;
+            border: 1px solid #30363d;
+            color: #c9d1d9;
+            padding: 8px 12px;
+            margin: 5px 0;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 12px;
+            text-align: left;
+        }
+        .suggestion-btn:hover {
+            background: #30363d;
+        }
+
+        /* Main Dashboard */
+        .main-dashboard {
+            padding: 20px;
+            overflow-y: auto;
+        }
+        .dashboard-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .scan-controls {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+        .target-input {
+            background: #21262d;
+            border: 1px solid #30363d;
+            color: #c9d1d9;
+            padding: 10px 15px;
+            border-radius: 6px;
+            width: 300px;
+        }
+        .scan-btn {
+            background: #238636;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .scan-btn:hover {
+            background: #2ea043;
+        }
+        .scan-status {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .status-card {
+            background: #21262d;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .status-card h3 {
+            color: #58a6ff;
+            margin-bottom: 10px;
+        }
+        .findings-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .finding-card {
+            background: #21262d;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .severity-critical { border-left: 4px solid #f85149; }
+        .severity-high { border-left: 4px solid #ff6b35; }
+        .severity-medium { border-left: 4px solid #d29922; }
+        .severity-low { border-left: 4px solid #3fb950; }
+
+        /* File Categories Panel */
+        .files-panel {
+            background: #161b22;
+            border-left: 1px solid #30363d;
+            padding: 20px;
+            overflow-y: auto;
+        }
+        .files-header {
+            color: #58a6ff;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .file-category {
+            margin-bottom: 20px;
+        }
+        .category-header {
+            color: #f0f6fc;
+            font-weight: bold;
+            padding: 10px 0;
+            border-bottom: 1px solid #30363d;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .file-list {
+            max-height: 150px;
+            overflow-y: auto;
+            margin-top: 10px;
+        }
+        .file-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 5px 10px;
+            margin: 2px 0;
+            background: #21262d;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+        .file-item:hover {
+            background: #30363d;
+        }
+        .file-size {
+            color: #7d8590;
+            font-size: 10px;
+        }
+        .expand-icon {
+            color: #7d8590;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="station-container">
+        <!-- AI Side Panel -->
+        <div class="ai-panel">
+            <div class="ai-header">
+                <span class="ai-status"></span>
+                AI Security Copilot
+            </div>
+
+            <div class="ai-chat" id="aiChat">
+                <div style="color: #7d8590; font-size: 12px;">AI Agent ready. Ask me about vulnerabilities, attack paths, or remediation strategies...</div>
+            </div>
+
+            <textarea class="ai-input" id="aiInput" rows="3" placeholder="Ask AI about findings, suggest attack paths, or request analysis..."></textarea>
+
+            <div class="ai-suggestions">
+                <div style="color: #7d8590; font-size: 12px; margin-bottom: 10px;">Quick Actions:</div>
+                <button class="suggestion-btn" onclick="askAI('Analyze latest scan results')">🔍 Analyze Latest Scan</button>
+                <button class="suggestion-btn" onclick="askAI('Suggest attack paths')">⚡ Suggest Attack Paths</button>
+                <button class="suggestion-btn" onclick="askAI('Prioritize vulnerabilities')">📊 Prioritize Findings</button>
+                <button class="suggestion-btn" onclick="askAI('Generate remediation plan')">🛠️ Generate Remediation</button>
+                <button class="suggestion-btn" onclick="askAI('Export findings to report')">📄 Export Report</button>
+            </div>
+        </div>
+
+        <!-- Main Dashboard -->
+        <div class="main-dashboard">
+            <div class="dashboard-header">
+                <h1>ProPentest AI Station</h1>
+                <div class="scan-controls">
+                    <input type="text" class="target-input" id="targetInput" placeholder="Enter target (e.g., example.com)">
+                    <button class="scan-btn" onclick="startScan()">Start Scan</button>
+                </div>
+            </div>
+
+            <div class="scan-status">
+                <div class="status-card">
+                    <h3>Current Scan</h3>
+                    <div id="currentScan">No active scan</div>
+                </div>
+                <div class="status-card">
+                    <h3>Tools Running</h3>
+                    <div id="toolsStatus">0/8 tools active</div>
+                </div>
+                <div class="status-card">
+                    <h3>Total Findings</h3>
+                    <div id="totalFindings">0 vulnerabilities</div>
+                </div>
+                <div class="status-card">
+                    <h3>AI Analysis</h3>
+                    <div id="aiAnalysis">Ready</div>
+                </div>
+            </div>
+
+            <div class="findings-grid" id="findingsGrid">
+                <!-- Findings will be populated here -->
+                <div class="finding-card severity-high">
+                    <h4>High Severity Finding</h4>
+                    <p>Example vulnerability found during scan...</p>
+                    <small>Tool: nmap | Confidence: 95%</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- File Categories Panel -->
+        <div class="files-panel">
+            <div class="files-header">Scan Results</div>
+
+            <div class="file-category">
+                <div class="category-header" onclick="toggleCategory('scans')">
+                    Scans <span class="expand-icon">▼</span>
+                </div>
+                <div class="file-list" id="scans-files">
+                    <div class="file-item">
+                        <span>nmap_scan.xml</span>
+                        <span class="file-size">2.1KB</span>
+                    </div>
+                    <div class="file-item">
+                        <span>nuclei_results.json</span>
+                        <span class="file-size">856B</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="file-category">
+                <div class="category-header" onclick="toggleCategory('reports')">
+                    Reports <span class="expand-icon">▼</span>
+                </div>
+                <div class="file-list" id="reports-files">
+                    <div class="file-item">
+                        <span>summary_report.html</span>
+                        <span class="file-size">15.2KB</span>
+                    </div>
+                    <div class="file-item">
+                        <span>findings.json</span>
+                        <span class="file-size">3.4KB</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="file-category">
+                <div class="category-header" onclick="toggleCategory('osint')">
+                    OSINT <span class="expand-icon">▼</span>
+                </div>
+                <div class="file-list" id="osint-files">
+                    <div class="file-item">
+                        <span>spiderfoot_intel.json</span>
+                        <span class="file-size">7.8KB</span>
+                    </div>
+                    <div class="file-item">
+                        <span>subdomain_enum.txt</span>
+                        <span class="file-size">1.2KB</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="file-category">
+                <div class="category-header" onclick="toggleCategory('exploits')">
+                    Exploits <span class="expand-icon">▼</span>
+                </div>
+                <div class="file-list" id="exploits-files">
+                    <div class="file-item">
+                        <span>searchsploit_results.json</span>
+                        <span class="file-size">4.1KB</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // AI Chat functionality
+        function askAI(question) {
+            document.getElementById('aiInput').value = question;
+            sendToAI();
+        }
+
+        function sendToAI() {
+            const input = document.getElementById('aiInput');
+            const chat = document.getElementById('aiChat');
+
+            if (input.value.trim()) {
+                // Add user message
+                chat.innerHTML += `<div style="margin: 10px 0; padding: 8px; background: #238636; border-radius: 4px;">You: ${input.value}</div>`;
+
+                // Simulate AI response
+                setTimeout(() => {
+                    chat.innerHTML += `<div style="margin: 10px 0; padding: 8px; background: #1f6feb; border-radius: 4px;">AI: Analyzing your request...</div>`;
+                    chat.scrollTop = chat.scrollHeight;
+                }, 500);
+
+                input.value = '';
+            }
+        }
+
+        // Scan functionality
+        function startScan() {
+            const target = document.getElementById('targetInput').value;
+            if (target) {
+                document.getElementById('currentScan').textContent = `Scanning ${target}...`;
+                document.getElementById('toolsStatus').textContent = '3/8 tools active';
+
+                // Simulate scan progress
+                setTimeout(() => {
+                    document.getElementById('totalFindings').textContent = '12 vulnerabilities';
+                    document.getElementById('aiAnalysis').textContent = 'Analyzing findings...';
+                }, 2000);
+            }
+        }
+
+        // File category toggle
+        function toggleCategory(category) {
+            const fileList = document.getElementById(category + '-files');
+            const isVisible = fileList.style.display !== 'none';
+            fileList.style.display = isVisible ? 'none' : 'block';
+
+            const icon = document.querySelector(`[onclick="toggleCategory('${category}')"] .expand-icon`);
+            icon.textContent = isVisible ? '▶' : '▼';
+        }
+
+        // Enter key for AI input
+        document.getElementById('aiInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendToAI();
+            }
+        });
+
+        // Initialize real-time updates
+        setInterval(() => {
+            // Simulate real-time updates
+            const tools = ['nmap', 'nuclei', 'gobuster', 'subfinder', 'ffuf', 'spiderfoot', 'searchsploit', 'masscan'];
+            const activeTools = Math.floor(Math.random() * 4) + 1;
+            document.getElementById('toolsStatus').textContent = `${activeTools}/8 tools active`;
+        }, 5000);
+    </script>
+</body>
+</html>

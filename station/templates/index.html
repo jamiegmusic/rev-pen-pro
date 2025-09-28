@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pro Pentest Station</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">⚡ Pro Pentest Station</div>
+    <nav>
+      <a href="/">Dashboard</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="card">
+      <h2>Start New Scan</h2>
+      <form action="/start-scan" method="post" class="grid">
+        <label>
+          Target
+          <input type="text" name="target" placeholder="example.com" required />
+        </label>
+        <label>
+          Intensity
+          <select name="intensity">
+            <option value="light">Light</option>
+            <option value="normal" selected>Normal</option>
+            <option value="aggressive">Aggressive</option>
+          </select>
+        </label>
+        <div class="actions">
+          <button type="submit">🚀 Launch Scan</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Recent Reports</h2>
+      {% if reports %}
+      <ul class="list">
+        {% for r in reports %}
+          <li>
+            <a href="/report/{{ r }}">{{ r }}</a>
+          </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+        <p>No reports yet. Launch a scan to get started.</p>
+      {% endif %}
+    </section>
+
+    <section class="card">
+      <h2>AI Agent</h2>
+      <form action="/agent/ask" method="post" class="grid">
+        <label>
+          Ask the Agent
+          <input type="text" name="prompt" placeholder="Summarize latest findings and next steps" required />
+        </label>
+        <div class="actions">
+          <button type="submit">🧠 Ask</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

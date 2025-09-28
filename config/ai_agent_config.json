@@ -1,0 +1,99 @@
+{
+  "agent_name": "ProPentestEliteAI",
+  "output_directory": "reports/ai_analysis",
+  "auto_analysis": true,
+  "generate_reports": true,
+  "generate_html_reports": true,
+  "auto_save_reports": true,
+  "threat_intelligence": true,
+  "code_analysis": true,
+  "vulnerability_scoring": true,
+  "executive_summary": true,
+  "reasoning_engine": {
+    "enabled": true,
+    "default_reasoning_type": "comprehensive",
+    "security_focus": true,
+    "confidence_threshold": 0.75
+  },
+  "memory_system": {
+    "enabled": true,
+    "database_path": "data/security_agent_memory.db",
+    "max_working_memory": 1000,
+    "retention_days": 365,
+    "embeddings_enabled": false
+  },
+  "coding_engine": {
+    "enabled": true,
+    "security_analysis": true,
+    "secure_code_generation": true,
+    "compliance_checking": true,
+    "supported_languages": [
+      "python", "javascript", "typescript", "java", "c++", "c", "go", 
+      "rust", "php", "ruby", "powershell", "bash", "sql"
+    ]
+  },
+  "deep_scanner_integration": {
+    "enabled": true,
+    "auto_deep_scan": true,
+    "parallel_processing": true,
+    "max_concurrent_scans": 5
+  },
+  "reporting": {
+    "formats": ["json", "html"],
+    "include_executive_summary": true,
+    "include_technical_details": true,
+    "include_remediation_steps": true,
+    "include_ai_confidence": true,
+    "severity_color_coding": true
+  },
+  "security_analysis": {
+    "vulnerability_analysis": true,
+    "threat_modeling": true,
+    "risk_assessment": true,
+    "compliance_checking": true,
+    "attack_surface_analysis": true,
+    "exploit_assessment": true
+  },
+  "integrations": {
+    "nmap": {
+      "enabled": true,
+      "auto_parse": true,
+      "enhance_with_ai": true
+    },
+    "nikto": {
+      "enabled": true,
+      "auto_parse": true,
+      "web_vulnerability_focus": true
+    },
+    "gobuster": {
+      "enabled": true,
+      "auto_parse": true,
+      "directory_analysis": true
+    },
+    "custom_tools": {
+      "enabled": true,
+      "auto_detect_format": true
+    }
+  },
+  "ai_capabilities": {
+    "intelligence_level": 10,
+    "memory_capacity": 10,
+    "reasoning_capability": 10,
+    "coding_understanding": 10,
+    "security_expertise": 10,
+    "learning_enabled": true,
+    "adaptation_enabled": true
+  },
+  "performance": {
+    "async_processing": true,
+    "parallel_analysis": true,
+    "caching_enabled": true,
+    "optimization_level": "high"
+  },
+  "logging": {
+    "enabled": true,
+    "level": "INFO",
+    "file_path": "logs/ai_agent.log",
+    "include_performance_metrics": true
+  }
+}

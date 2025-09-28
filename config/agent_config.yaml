@@ -1,0 +1,87 @@
+database:
+  # Local SQLite for development
+  local:
+    url: "sqlite:///pentest_memory.db"
+    pool_size: 20
+    max_overflow: 30
+  
+  # Google Cloud SQL for production
+  cloud:
+    type: "cloudsql"
+    instance_connection_name: "sturdy-conduit-464122-g7:europe-west2:pentest-db"
+    database_name: "pentestkit"
+    username: "postgres"
+    # Password via environment variable: CLOUDSQL_PASSWORD
+    pool_size: 20
+    max_overflow: 30
+
+api_keys:
+  shodan: "YOUR_SHODAN_API_KEY"
+  censys: "YOUR_CENSYS_API_KEY"
+  openai: "YOUR_OPENAI_API_KEY"
+  virustotal: "YOUR_VIRUSTOTAL_API_KEY"
+
+scanning:
+  max_threads: 100
+  timeout: 30
+  rate_limit: 50
+  user_agents:
+    - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+    - "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+
+evasion:
+  enable_timing_evasion: true
+  enable_payload_encoding: true
+  enable_decoys: false
+  enable_fragmentation: false
+  proxy_rotation: true
+
+exploitation:
+  metasploit_rpc:
+    host: "127.0.0.1"
+    port: 55552
+    username: "msf"
+    password: "password"
+  auto_exploit: false
+  max_sessions: 10
+  session_timeout: 3600
+
+reporting:
+  auto_generate: true
+  formats: ["html", "pdf", "json", "csv"]
+  include_screenshots: true
+  include_remediation: true
+  executive_summary: true
+
+compliance:
+  frameworks: ["OWASP", "NIST", "PCI-DSS", "GDPR"]
+  auto_mapping: true
+
+# Google Cloud Integration
+cloud:
+  enabled: true
+  provider: "gcp"
+  
+  # Storage Configuration
+  storage:
+    enabled: true
+    backup_scan_results: true
+    backup_reports: true
+    backup_cloned_apps: true
+    retention_days: 90
+  
+  # Scaling Configuration  
+  scaling:
+    enabled: true
+    auto_scale: true
+    min_instances: 1
+    max_instances: 10
+    scale_up_threshold: 5  # number of queued scans
+    scale_down_threshold: 2
+  
+  # Logging Configuration
+  logging:
+    enabled: true
+    centralized: true
+    log_level: "INFO"
+    include_scan_details: true

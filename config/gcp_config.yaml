@@ -1,0 +1,40 @@
+google_cloud:
+  project_id: "sturdy-conduit-464122-g7"
+  region: "europe-west2"
+  zone: "europe-west2-a"
+  
+  # Cloud Storage Configuration
+  storage:
+    bucket_name: "propentestkit-artifacts"
+    locations:
+      scan_results: "scan-results/"
+      cloned_apps: "cloned-apps/"
+      reports: "reports/"
+      logs: "logs/"
+    
+  # Cloud SQL Configuration  
+  database:
+    instance_name: "pentest-db"
+    database_name: "pentestkit"
+    username: "postgres"
+    # Password should be set via environment variable CLOUDSQL_PASSWORD
+    connection_name: "sturdy-conduit-464122-g7:europe-west2:pentest-db"
+    
+  # Cloud Run Configuration
+  cloud_run:
+    service_name: "pentest-agent"
+    image: "gcr.io/sturdy-conduit-464122-g7/pentest-agent"
+    memory: "2Gi"
+    cpu: "1000m"
+    max_instances: 10
+    
+  # Cloud Functions Configuration
+  functions:
+    runtime: "python311"
+    memory: "512MB"
+    timeout: "540s"
+    
+  # Cloud Logging Configuration
+  logging:
+    log_name: "propentestkit-logs"
+    resource_type: "global"
